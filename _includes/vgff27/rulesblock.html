@@ -49,10 +49,6 @@
     <li>{{i['Rules-Chara Change']}}</li>
     {% endif %}
 
-    {% if i['Rules-Glitches'] %}
-    <li>{{i['Rules-Glitches']}}</li>
-    {% endif %}
-
     {% if i['Rules-Disconnect'] %}
     <li>{{i['Rules-Disconnect']}}</li>
     {% endif %}
@@ -60,6 +56,10 @@
 {% if i['Rules-Game Settings'] %}
 <h3>Game Settings</h3>
 <p>{{ i['Rules-Game Settings'] | newline_to_br }}</p>
+{% endif %}
+{% if i['Rules-Glitches'] %}
+<h3>Glitches</h3>
+<p>{{ i['Rules-Glitches'] | newline_to_br }}</p>
 {% endif %}
 {% if i['Rules-Notes'] %}
 <h3>Additional Rules</h3>

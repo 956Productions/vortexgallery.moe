@@ -1,7 +1,7 @@
 ---
 title: "Event Information"
 published: true
-layout: vgff26/rules
+layout: vgff27/rules
 ---
 ## Player's Guide
 <div class="is-hidden-touch" style="height: 80vh;">
