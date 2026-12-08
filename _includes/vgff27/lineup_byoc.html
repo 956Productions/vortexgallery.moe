@@ -22,7 +22,10 @@
                 {% if i['Setups Wanted'] %}<span class="tag">🙌 Bring Setups!</span>{% endif %}
             </div>
             {% if i['Setups Wanted Comment'] %}
-            <div class="content"><small>ℹ️ {{ i['Setups Wanted Comment'] }}</small></div>
+            <div class="content"><small>🖥️ {{ i['Setups Wanted Comment'] }}</small></div>
+            {% endif %}
+            {% if i['Display Comment'] %}
+            <div class="content"><small>ℹ️ {{ i['Comments'] }}</small></div>
             {% endif %}
         </div>
     </div>
