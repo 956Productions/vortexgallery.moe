@@ -5,8 +5,10 @@
     {% if i['Format-Rollup'] %}
     <li>Format: {{ i['Format-Rollup'] }}</li>
     {% endif %}
+    <!--
     <li>Bracket start time (CST, GMT-6): {{ i['Time-Start Pools (Website)'] | default: 'See Schedule'}} </li>
     <li>Finals start time (CST, GMT-6): {{ i['Time-Start Finals (Website)'] | default: 'See Schedule'}} </li>
+    -->
     <li>Registration cap: {{i['Info-Cap'] | default: "TBA"}}</li>
     <li>Registration fee: ${{i['Info-Entry Fee'] | default: "TBA"}}</li>
     <li>Registration close (CST, GMT-6): Sun 1/25 11:59pm </li>

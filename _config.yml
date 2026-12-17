@@ -21,6 +21,8 @@ youtube: https://956pro.com/youtube
 nav:
   - title: FAQ
     url: /faq
+  - title: Rules & Info
+    url: /info
   - title: Results
     url: https://956.productions/results
   - title: After Hours
